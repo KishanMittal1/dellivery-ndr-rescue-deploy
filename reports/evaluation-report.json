@@ -1,0 +1,63 @@
+{
+  "project": "Dellivery NDR Rescue",
+  "reportType": "Rule-based baseline evaluation",
+  "generatedAt": "2026-12-22T18:03:26.430Z",
+  "dataset": {
+    "totalLines": 300,
+    "validConversations": 300,
+    "invalidJsonLines": 0
+  },
+  "overall": {
+    "totalEvaluated": 300,
+    "correctPredictions": 300,
+    "incorrectPredictions": 0,
+    "accuracyPercentage": 100
+  },
+  "categoryStats": {
+    "address_update": {
+      "total": 55,
+      "correct": 55
+    },
+    "reattempt": {
+      "total": 97,
+      "correct": 97
+    },
+    "no_reply": {
+      "total": 21,
+      "correct": 21
+    },
+    "rto": {
+      "total": 26,
+      "correct": 26
+    },
+    "opt_out": {
+      "total": 15,
+      "correct": 15
+    },
+    "close_politely": {
+      "total": 20,
+      "correct": 20
+    },
+    "prepaid": {
+      "total": 31,
+      "correct": 31
+    },
+    "redirect": {
+      "total": 18,
+      "correct": 18
+    },
+    "no_promise": {
+      "total": 17,
+      "correct": 17
+    }
+  },
+  "confusion": {},
+  "mismatchSamples": [],
+  "notes": [
+    "Rule-based baseline evaluator.",
+    "No live AI model is called.",
+    "Gold labels are used only for scoring.",
+    "Predictions use customer text and NDR reason.",
+    "This score is not production AI accuracy."
+  ]
+}
